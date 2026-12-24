@@ -1,0 +1,12 @@
+作品集｜GitHub Pages 繳交版（2026/12/24）
+
+1. 完整解壓縮 ZIP。直接開啟解壓後的 index.html 即可預覽。
+2. 把 index.html、其餘 HTML、assets 資料夾及 .nojekyll 一起上傳到 GitHub 儲存庫根目錄（不要只上傳 ZIP 或多包一層資料夾）。
+3. GitHub Settings → Pages → Deploy from a branch → main → /(root) → Save。
+4. 等待發布完成，按 Visit site 開啟正式網站。繳交的是 GitHub Pages 網址，不是 ZIP 或 GitHub 儲存庫網址。
+5. 請確認首頁、各年級與作品照片、影片在正式網址能正常開啟。公開前確認個人資料可否公開。
+
+收錄大一 12、大二 19、大三 9、課外練習 17，共 57 項作品（含三支 MP4）。
+採原生 HTML／CSS／JavaScript，無需 npm 或建置指令。
+修改資料：assets/content.js；版型：assets/app.js；樣式：assets/styles.css；互動：assets/effects.js。
+詳細發布步驟：ASSIGNMENT.md；修改方式：EDITING.md。
